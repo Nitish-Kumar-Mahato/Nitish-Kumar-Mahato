@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hi, I'm Nitish Kumar Mahato  
 
-<!--
-**Nitish-Kumar-Mahato/Nitish-Kumar-Mahato** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Full Stack Software Developer | Founder @ HM Enterprises Pvt. Ltd  
 
-Here are some ideas to get you started:
+I specialize in building dynamic enterprise solutions using modern technologies and scalable architectures.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- **Frontend:** React, Bootstrap, JavaScript, HTML5, CSS3  
+- **Backend:** ASP.NET Core, Node.js, Express  
+- **Database:** SQL Server, PostgreSQL, MongoDB  
+- **DevOps:** AWS, Azure DevOps, Docker, CI/CD  
+- **Tools:** Git, VS Code, Postman, Figma
+
+## 💡 Current Projects
+- 🧩 **Dynamic Org Structure Management System** — ASP.NET Core + SQL Server  
+- 🧾 **Invoice Software System** — Full CRUD + Reports + CSV Import/Export  
+- 🛒 **The Golden Mart** — Online Grocery Store (React + .NET API)
+
+## 📫 Connect With Me
+🌐 [Portfolio](https://nitishkumar.dev)  
+💼 [LinkedIn](https://linkedin.com/in/nitishkumar-dev)  
+📧 nitish74kumar96@gmail.com  
+
+---
+⭐ **“Code. Automate. Scale.” — HM Enterprises Pvt. Ltd**
